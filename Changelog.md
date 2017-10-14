@@ -1,6 +1,9 @@
 # Version History
 
 ## pylev3 changelog
+* v1.0.3
+    * minor changes in meta information
+
 * v1.0.2
     * fix bug with dockstring in pylev3 module
 
